@@ -23,7 +23,7 @@ A Python package for analyzing document layouts using deep learning models. This
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/kryptologyst/Document-Layout-Analysisgit
+   git clone https://github.com/kryptologyst/Document-Layout-Analysis.git
    cd Document-Layout-Analysis
    ```
 
