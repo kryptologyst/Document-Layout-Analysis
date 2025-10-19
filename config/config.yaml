@@ -1,0 +1,39 @@
+# Document Layout Analysis Configuration
+
+# Model Configuration
+model:
+  name: "PubLayNet"
+  config_path: "lp://PubLayNet/faster_rcnn_R_50_FPN_3x/config"
+  confidence_threshold: 0.5
+  label_map:
+    0: "Text"
+    1: "Title" 
+    2: "List"
+    3: "Table"
+    4: "Figure"
+
+# Image Processing
+image:
+  max_width: 1200
+  max_height: 1600
+  output_format: "png"
+
+# Visualization
+visualization:
+  box_width: 3
+  figure_size: [12, 8]
+  show_element_type: true
+  save_results: true
+
+# Paths
+paths:
+  data_dir: "data"
+  models_dir: "models"
+  output_dir: "outputs"
+  sample_images: "data/sample_images"
+
+# Logging
+logging:
+  level: "INFO"
+  format: "{time:YYYY-MM-DD HH:mm:ss} | {level} | {name}:{function}:{line} - {message}"
+  file: "logs/document_layout.log"
